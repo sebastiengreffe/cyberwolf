@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyberwolf — The Guiding Voice</title>
+  <meta name="description" content="Cyberwolf is your digital compass. Multi-layer protection that scans your surroundings, detects threats, and keeps you safe.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- =============================================
+       NAVIGATION
+       ============================================= -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__brand">
+      <svg class="logo-icon" viewBox="0 0 222 193" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true">
+        <path d="M102.336 152.686H119.664L152.032 97.1046L143.205 82.0648H78.7953L69.9676 97.1046L102.336 152.686ZM61.7938 52.3122H74.545L95.1429 16.0206L88.6039 21.2519H133.396L126.857 16.0206L147.455 52.3122H160.206L166.091 41.8498L141.897 0H80.1031L55.9087 41.8498L61.7938 52.3122ZM142.878 192.901H191.267L222 139.281L197.806 97.4316H185.709L179.496 108.221L200.748 144.186L199.44 136.012L176.881 174.919L184.728 171.65H142.878L136.666 182.439L142.878 192.901ZM79.1223 192.901L85.3344 182.439L79.1223 171.65H37.2725L45.1193 174.919L22.5597 136.012L21.2519 144.186L42.5037 108.221L36.2916 97.4316H24.1944L0 139.281L30.7334 192.901H79.1223Z"/>
+      </svg>
+      Cyberwolf
+    </a>
+
+    <ul class="nav__links">
+      <li><a href="product.html">Product</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how-it-works">App</a></li>
+    </ul>
+
+    <div class="nav__cta">
+      <a href="#" class="btn btn--ghost">Log in</a>
+      <a href="product.html" class="btn btn--orange">Get Early Access</a>
+    </div>
+  </nav>
+
+
+  <!-- =============================================
+       HERO
+       ============================================= -->
+  <section class="hero">
+    <!-- Guardian Orb -->
+    <canvas id="orb-canvas" class="orb-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">[ CYBERWOLF CORE ] &nbsp;—&nbsp; [ VIP CYBERSECURITY ] &nbsp;—&nbsp; [ 24/7 PROTECTION ]</p>
+
+      <h1 class="hero__title">Hidden but<br>Present.</h1>
+
+      <p class="hero__sub">
+        Enterprise-grade security for your personal life.
+        24/7 expert protection and monitoring for executives,
+        high-net-worth individuals, and their families.
+      </p>
+
+      <div class="hero__actions">
+        <a href="product.html" class="btn btn--light btn--lg">Explore Product</a>
+        <a href="#features" class="btn btn--ghost btn--lg">Learn more &nbsp;↓</a>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- =============================================
+       THREAT GRADIENT BAR
+       ============================================= -->
+  <section class="threat-bar fade-up">
+    <div class="threat-bar__top">
+      <span class="threat-bar__title">[ Threat Gradient ]</span>
+    </div>
+    <div class="threat-gradient-strip">
+      <span>Nothing to worry about.</span>
+      <span>Take action now.</span>
+    </div>
+    <p class="threat-bar__note">
+      The colour of your app conveys your current threat level at a glance — no jargon, no dashboards.
+      White means you're safe. Full warm orange? Less so.
+    </p>
+  </section>
+
+
+  <!-- =============================================
+       FEATURES
+       ============================================= -->
+  <section class="features" id="features">
+    <div class="section-header fade-up">
+      <p class="eyebrow">[ CORE SERVICES ]</p>
+      <h2 style="margin-top: 16px;">Enterprise protection.<br>Personal service.</h2>
+    </div>
+
+    <div class="features__grid stagger">
+
+      <div class="feat-card">
+        <span class="feat-card__num">01</span>
+        <svg class="feat-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+        </svg>
+        <h3 class="feat-card__title">Device Hardening</h3>
+        <p class="feat-card__text">
+          Enterprise-grade security for personal devices. Our experts harden
+          your iPhone, iPad, MacBook, and Windows systems against targeted attacks.
+        </p>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-card__num">02</span>
+        <svg class="feat-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+        </svg>
+        <h3 class="feat-card__title">24/7 Monitoring</h3>
+        <p class="feat-card__text">
+          Our Security Operations Center monitors your accounts, devices, and network
+          around the clock. Early threat detection with expert analysis.
+        </p>
+      </div>
+
+      <div class="feat-card">
+        <span class="feat-card__num">03</span>
+        <svg class="feat-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+        </svg>
+        <h3 class="feat-card__title">Incident Response</h3>
+        <p class="feat-card__text">
+          When threats emerge, our experts respond immediately. Forensic scanning,
+          remediation, and guidance available 24/7 worldwide.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       APP SHOWCASE  ("The Sixth Sense")
+       ============================================= -->
+  <section class="app-showcase" id="how-it-works">
+    <div class="app-showcase__inner">
+
+      <div class="app-showcase__text">
+        <div class="section-header">
+          <p class="eyebrow">[ THE CYBERWOLF APP ]</p>
+          <h2 style="color: var(--on-dark); margin-top: 16px;">Your personal<br>security portal.</h2>
+        </div>
+
+        <p class="lead" style="color: var(--on-dark-dim); max-width: 400px;">
+          Access real-time status of your devices, accounts, and security
+          posture. Get alerts, manage hardening, and reach our expert team instantly.
+        </p>
+
+        <div class="threat-key">
+          <div class="threat-key-row">
+            <div class="threat-dot" style="background: var(--orange); border-radius: 3px;"></div>
+            <span><strong>Device Status</strong> — See hardening status across all devices</span>
+          </div>
+          <div class="threat-key-row">
+            <div class="threat-dot" style="background: var(--orange); border-radius: 3px;"></div>
+            <span><strong>Account Monitoring</strong> — Real-time alerts on compromised credentials</span>
+          </div>
+          <div class="threat-key-row">
+            <div class="threat-dot" style="background: var(--orange); border-radius: 3px;"></div>
+            <span><strong>Expert Access</strong> — Direct chat with cybersecurity specialists</span>
+          </div>
+          <div class="threat-key-row">
+            <div class="threat-dot" style="background: var(--orange); border-radius: 3px;"></div>
+            <span><strong>Incident Response</strong> — Rapid response and forensic tools</span>
+          </div>
+        </div>
+
+        <div style="margin-top: 44px;">
+          <a href="product.html" class="btn btn--light btn--lg">See the full app →</a>
+        </div>
+      </div>
+
+      <div class="app-phones app-phones--single">
+        <div class="phone phone--showcase">
+          <div class="phone__notch"></div>
+
+          <!-- Screen 1: Safe -->
+          <div class="phone__screen phone__screen--anim screen--safe" data-state="0">
+            <div class="phone-ui">
+              <div class="phone-ui__label">Status</div>
+              <div class="phone-ui__value">All Clear</div>
+              <div class="phone-ui__bar phone-ui__bar--safe"></div>
+              <div class="phone-ui__items">
+                <div class="phone-ui__item">✓ 3 devices hardened</div>
+                <div class="phone-ui__item">✓ 9 accounts secure</div>
+                <div class="phone-ui__item">✓ Network clean</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 2: Elevated -->
+          <div class="phone__screen phone__screen--anim screen--mid" data-state="1" style="opacity:0;">
+            <div class="phone-ui">
+              <div class="phone-ui__label">Status</div>
+              <div class="phone-ui__value" style="color:rgba(26,25,24,0.8)">Monitoring</div>
+              <div class="phone-ui__bar phone-ui__bar--mid"></div>
+              <div class="phone-ui__items">
+                <div class="phone-ui__item">⚠ Unusual login detected</div>
+                <div class="phone-ui__item">✓ Devices secure</div>
+                <div class="phone-ui__item">→ SOC reviewing</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 3: Alert -->
+          <div class="phone__screen phone__screen--anim screen--danger" data-state="2" style="opacity:0;">
+            <div class="phone-ui">
+              <div class="phone-ui__label">Alert</div>
+              <div class="phone-ui__value" style="color:rgba(26,25,24,0.85)">Action Required</div>
+              <div class="phone-ui__bar phone-ui__bar--danger"></div>
+              <div class="phone-ui__items">
+                <div class="phone-ui__item">⚡ Threat identified</div>
+                <div class="phone-ui__item">⚡ Expert responding</div>
+                <div class="phone-ui__item">⚡ Tap to connect</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       STATS
+       ============================================= -->
+  <section class="stats">
+    <div class="stats__grid stagger">
+      <div>
+        <div class="stat__value">24 / 7</div>
+        <div class="stat__label">Global SOC Coverage</div>
+      </div>
+      <div>
+        <div class="stat__value">Fortune 500</div>
+        <div class="stat__label">Grade Security Tools</div>
+      </div>
+      <div>
+        <div class="stat__value">Expert</div>
+        <div class="stat__label">Personal Support Team</div>
+      </div>
+      <div>
+        <div class="stat__value">100%</div>
+        <div class="stat__label">Personalized Service</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FINAL CTA
+       ============================================= -->
+  <section class="cta-section">
+    <p class="eyebrow cta-section__eyebrow">[ CYBERWOLF CORE ]</p>
+    <h2 class="cta-section__title">Discrete protection<br>for those who matter.</h2>
+    <p class="cta-section__sub">
+      Privacy as both technology and trust. Enterprise security for your personal life,
+      managed by experts who understand what you need to protect.
+    </p>
+    <div class="cta-section__actions">
+      <a href="product.html" class="btn btn--light btn--lg">Learn More</a>
+      <a href="#" class="btn btn--orange btn--lg">Join the Wolfpack &nbsp;→</a>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="footer">
+    <span>[ WEWANTMORE ]</span>
+    <span>[ INDEPENDENT DESIGN STUDIO ]</span>
+    <span>[ CYBERWOLF ]</span>
+  </footer>
+
+
+  <!-- =============================================
+       SCRIPTS
+       ============================================= -->
+  <script>
+    // ========== SCROLL-TRIGGERED NAV ==========
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ========== FADE-UP & STAGGER ANIMATIONS ==========
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      }),
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll('.fade-up, .stagger').forEach(el => observer.observe(el));
+
+    // ========== GUARDIAN ORB ==========
+    class GuardianOrb {
+      constructor() {
+        this.canvas = document.getElementById('orb-canvas');
+        this.ctx = this.canvas.getContext('2d');
+
+        this.time = 0;
+        this.rotY = 0;
+        this.rotX = 0.3;   // slight tilt so top/bottom poles are visible
+
+        // Mouse velocity → pressure
+        this.prevMouseX = 0;
+        this.prevMouseY = 0;
+        this.velHistory = [];
+        this.pressure     = 1;   // 1 = relaxed / expanded
+        this.targetPressure = 1;
+
+        this.particles = [];
+        this.PARTICLE_COUNT = 800;
+
+        this.resize();
+        this.buildParticles();
+
+        window.addEventListener('resize', () => this.resize());
+        document.addEventListener('mousemove', (e) => this.onMouse(e));
+        window.addEventListener('blur', () => {
+          this.targetPressure = 1;
+          this.velHistory = [];
+        });
+
+        requestAnimationFrame(() => this.loop());
+      }
+
+      // ── canvas size ─────────────────────────────────────────
+      resize() {
+        const hero = document.querySelector('.hero');
+        this.canvas.width  = hero ? hero.offsetWidth  : window.innerWidth;
+        this.canvas.height = hero ? hero.offsetHeight : window.innerHeight;
+        // sphere sits in the right ~55 % of the hero
+        this.cx = this.canvas.width  * 0.70;
+        this.cy = this.canvas.height * 0.50;
+        this.baseR = Math.min(this.canvas.width, this.canvas.height) * 0.30;
+      }
+
+      // ── distribute points evenly on a unit sphere ────────────
+      buildParticles() {
+        const phi = Math.PI * (3 - Math.sqrt(5));   // golden-angle increment
+        for (let i = 0; i < this.PARTICLE_COUNT; i++) {
+          const ny = 1 - (i / (this.PARTICLE_COUNT - 1)) * 2;
+          const r  = Math.sqrt(1 - ny * ny);
+          const θ  = phi * i;
+          this.particles.push({
+            nx: Math.cos(θ) * r,
+            ny,
+            nz: Math.sin(θ) * r,
+            baseSize: 0.6 + Math.random() * 0.4,
+          });
+        }
+      }
+
+      // ── track mouse speed ────────────────────────────────────
+      onMouse(e) {
+        const dx = e.clientX - this.prevMouseX;
+        const dy = e.clientY - this.prevMouseY;
+        this.prevMouseX = e.clientX;
+        this.prevMouseY = e.clientY;
+
+        const speed = Math.sqrt(dx * dx + dy * dy);
+        this.velHistory.push(speed);
+        if (this.velHistory.length > 8) this.velHistory.shift();
+
+        const avg = this.velHistory.reduce((s, v) => s + v, 0) / this.velHistory.length;
+        this.targetPressure = avg > 18 ? 0.38 : 1.0;
+      }
+
+      // ── draw one particle dot ───────────────────────────────
+      drawDot(x, y, r, alpha) {
+        if (alpha < 0.01 || r < 0.1) return;
+        const ctx = this.ctx;
+        ctx.beginPath();
+        ctx.arc(x, y, r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(254,253,246,${alpha.toFixed(3)})`;
+        ctx.fill();
+      }
+
+      // ── main loop ─────────────────────────────────────────────
+      loop() {
+        this.time += 0.008;
+
+        const { ctx, canvas } = this;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // ease pressure toward target (mouse velocity → contract)
+        this.pressure += (this.targetPressure - this.pressure) * 0.05;
+
+        // breathing: slow sine oscillation, dampened when contracted
+        const breathe = 1 + Math.sin(this.time * 0.9) * 0.07 * this.pressure;
+        const R = this.baseR * (0.42 + this.pressure * 0.58) * breathe;
+
+        // dual-axis auto-rotation
+        this.rotY += 0.0028;
+        this.rotX += 0.0009;
+
+        // precompute rotation trig
+        const cosY = Math.cos(this.rotY), sinY = Math.sin(this.rotY);
+        const cosX = Math.cos(this.rotX), sinX = Math.sin(this.rotX);
+
+        // project particles onto 2-D canvas
+        const pts = this.particles.map((p) => {
+          // rotate Y axis
+          const x1 =  p.nx * cosY + p.nz * sinY;
+          const z1 = -p.nx * sinY + p.nz * cosY;
+          // rotate X axis
+          const y2 =  p.ny * cosX - z1  * sinX;
+          const z2 =  p.ny * sinX + z1  * cosX;
+
+          return {
+            sx:    this.cx + x1 * R,
+            sy:    this.cy + y2 * R,
+            depth: (z2 + 1) * 0.5,   // 0 = far back, 1 = front
+            size:  p.baseSize,
+          };
+        });
+
+        // painter's sort: back → front
+        pts.sort((a, b) => a.depth - b.depth);
+
+        pts.forEach(({ sx, sy, depth, size }) => {
+          const dotR  = size * (0.5 + depth * 1.2) * (R / this.baseR) * 1.6;
+          const alpha = (0.08 + depth * 0.72) * Math.min(this.pressure + 0.2, 1);
+          this.drawDot(sx, sy, dotR, alpha);
+        });
+
+        requestAnimationFrame(() => this.loop());
+      }
+    }
+
+    window.addEventListener('load', () => new GuardianOrb());
+
+    // ========== PHONE STATE ANIMATION ==========
+    (function () {
+      const screens = document.querySelectorAll('.phone__screen--anim');
+      if (!screens.length) return;
+      let current = 0;
+      const HOLD    = 3200;   // ms to hold each state
+      const OVERLAP = 1200;   // matches CSS transition duration
+
+      function advance() {
+        const next = (current + 1) % screens.length;
+        // Fade in next while current fades out
+        screens[next].style.opacity  = '1';
+        screens[next].style.zIndex   = '2';
+        screens[current].style.zIndex = '1';
+        setTimeout(() => {
+          screens[current].style.opacity = '0';
+          current = next;
+        }, OVERLAP);
+      }
+
+      // Set initial z-indices
+      screens.forEach((s, i) => { s.style.zIndex = i === 0 ? '2' : '1'; });
+
+      setInterval(advance, HOLD);
+    })();
+  </script>
+
+</body>
+</html>
